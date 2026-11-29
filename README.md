@@ -1574,6 +1574,7 @@
 | [1254-number-of-closed-islands](https://github.com/rounak-zecto99/code-forge/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rounak-zecto99/code-forge/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/rounak-zecto99/code-forge/tree/master/1631-path-with-minimum-effort) |
+| [2076-process-restricted-friend-requests](https://github.com/rounak-zecto99/code-forge/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rounak-zecto99/code-forge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Number Theory
 |  |
@@ -1740,6 +1741,7 @@
 | [0847-shortest-path-visiting-all-nodes](https://github.com/rounak-zecto99/code-forge/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0924-minimize-malware-spread](https://github.com/rounak-zecto99/code-forge/tree/master/0924-minimize-malware-spread) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rounak-zecto99/code-forge/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2076-process-restricted-friend-requests](https://github.com/rounak-zecto99/code-forge/tree/master/2076-process-restricted-friend-requests) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rounak-zecto99/code-forge/tree/master/2360-longest-cycle-in-a-graph) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/rounak-zecto99/code-forge/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3928-minimum-cost-to-buy-apples-ii) |
