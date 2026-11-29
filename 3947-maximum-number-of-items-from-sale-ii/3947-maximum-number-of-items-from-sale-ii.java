@@ -34,7 +34,7 @@ class Solution {
             int factor = item[0];
             int price = item[1];
 
-            if (price > 2L * minPrice) {
+            if (price >= 2L * minPrice) {
                 break;
             }
 
