@@ -196,6 +196,7 @@
 | [2137-pour-water-between-buckets-to-make-water-levels-equal](https://github.com/rounak-zecto99/code-forge/tree/master/2137-pour-water-between-buckets-to-make-water-levels-equal) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/rounak-zecto99/code-forge/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rounak-zecto99/code-forge/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2166-design-bitset](https://github.com/rounak-zecto99/code-forge/tree/master/2166-design-bitset) |
 | [2187-minimum-time-to-complete-trips](https://github.com/rounak-zecto99/code-forge/tree/master/2187-minimum-time-to-complete-trips) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/rounak-zecto99/code-forge/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rounak-zecto99/code-forge/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -830,6 +831,7 @@
 | [2062-count-vowel-substrings-of-a-string](https://github.com/rounak-zecto99/code-forge/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/rounak-zecto99/code-forge/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rounak-zecto99/code-forge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2166-design-bitset](https://github.com/rounak-zecto99/code-forge/tree/master/2166-design-bitset) |
 | [2211-count-collisions-on-a-road](https://github.com/rounak-zecto99/code-forge/tree/master/2211-count-collisions-on-a-road) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rounak-zecto99/code-forge/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rounak-zecto99/code-forge/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -1040,6 +1042,7 @@
 | [2062-count-vowel-substrings-of-a-string](https://github.com/rounak-zecto99/code-forge/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/rounak-zecto99/code-forge/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/rounak-zecto99/code-forge/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2166-design-bitset](https://github.com/rounak-zecto99/code-forge/tree/master/2166-design-bitset) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/rounak-zecto99/code-forge/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rounak-zecto99/code-forge/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/rounak-zecto99/code-forge/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -1389,6 +1392,7 @@
 | [0901-online-stock-span](https://github.com/rounak-zecto99/code-forge/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/rounak-zecto99/code-forge/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/1352-product-of-the-last-k-numbers) |
+| [2166-design-bitset](https://github.com/rounak-zecto99/code-forge/tree/master/2166-design-bitset) |
 ## Binary Search Tree
 |  |
 | ------- |
