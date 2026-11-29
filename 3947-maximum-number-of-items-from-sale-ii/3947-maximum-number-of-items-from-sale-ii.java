@@ -1,30 +1,49 @@
 class Solution {
-    record Item(int price, int factor) implements Comparable<Item> {
-        public int compareTo(Item other) {
-            return Integer.compare(price, other.price);
-        }
-    }
-
     public int maximumSaleItems(int[][] items, int budget) {
-        int n = items.length;
-        int cheapest = Arrays.stream(items).mapToInt(item -> item[1]).min().getAsInt();
-        int[] have = new int[n + 1], deals = new int[n + 1];  // have[f]: items with factor f
-        for (int[] item : items) have[item[0]]++;
-        Arrays.fill(deals, -1);  // counted when an item is reached
 
-        List<Item> worth = Arrays.stream(items).filter(item -> item[1] < 2 * cheapest)
-                .map(item -> new Item(item[1], item[0])).toList();
-        PriorityQueue<Item> heap = new PriorityQueue<>(worth);  // built in O(n)
-        int copies = 0;
-        while (!heap.isEmpty() && heap.peek().price <= budget) {  // the cheapest deal left is affordable
-            Item item = heap.poll();
-            if (deals[item.factor] < 0)  // from -1: the item itself is not a deal
-                for (int multiple = item.factor; multiple <= n; multiple += item.factor)
-                    deals[item.factor] += have[multiple];
-            int pairs = Math.min(deals[item.factor], budget / item.price);
-            copies += 2 * pairs;
-            budget -= pairs * item.price;
+        int n = items.length;
+        int maxFactor = 0;
+        int minPrice = Integer.MAX_VALUE;
+
+        for (int[] item : items) {
+            maxFactor = Math.max(maxFactor, item[0]);
+            minPrice = Math.min(minPrice, item[1]);
         }
-        return copies + budget / cheapest;
+
+        int[] freq = new int[maxFactor + 1];
+
+        for (int[] item : items) {
+            freq[item[0]]++;
+        }
+
+        int[] gain = new int[maxFactor + 1];
+
+        for (int f = 1; f <= maxFactor; f++) {
+            for (int mul = f; mul <= maxFactor; mul += f) {
+                gain[f] += freq[mul];
+            }
+            gain[f]--; //removing the selfGain
+        }
+
+        Arrays.sort(items, (a, b) -> Integer.compare(a[1], b[1]));
+
+        long remaining = budget;
+        long ans = 0;
+
+        for (int[] item : items) {
+            int factor = item[0];
+            int price = item[1];
+
+            if (price > 2L * minPrice) {
+                break;
+            }
+
+            long c = Math.min((long) gain[factor], remaining / price);
+            ans += c * 2;
+
+            remaining -= price * c;
+        }
+        ans += remaining / minPrice;
+        return (int) ans;
     }
 }
