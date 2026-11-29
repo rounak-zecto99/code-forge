@@ -247,6 +247,7 @@
 | [3934-smallest-unique-subarray](https://github.com/rounak-zecto99/code-forge/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/rounak-zecto99/code-forge/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/rounak-zecto99/code-forge/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4020-elevator-requests-i](https://github.com/rounak-zecto99/code-forge/tree/master/4020-elevator-requests-i) |
 | [4027-elevator-requests-iii](https://github.com/rounak-zecto99/code-forge/tree/master/4027-elevator-requests-iii) |
 | [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/rounak-zecto99/code-forge/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
@@ -426,6 +427,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rounak-zecto99/code-forge/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rounak-zecto99/code-forge/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/rounak-zecto99/code-forge/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/rounak-zecto99/code-forge/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 | [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/rounak-zecto99/code-forge/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Prefix Sum
@@ -532,6 +534,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rounak-zecto99/code-forge/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rounak-zecto99/code-forge/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/rounak-zecto99/code-forge/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4027-elevator-requests-iii](https://github.com/rounak-zecto99/code-forge/tree/master/4027-elevator-requests-iii) |
 | [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/rounak-zecto99/code-forge/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Math
@@ -1135,6 +1138,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/rounak-zecto99/code-forge/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/rounak-zecto99/code-forge/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3928-minimum-cost-to-buy-apples-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Monotonic Queue
 |  |
 | ------- |
