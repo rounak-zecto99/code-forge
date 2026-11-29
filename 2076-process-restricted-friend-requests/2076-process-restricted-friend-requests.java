@@ -1,14 +1,28 @@
-class Solution {
-    int[] rank;
-    int[] parent;
+import java.util.*;
 
+class Solution {
+
+    int[] parent;
+    Set<Integer>[] forbidden;
+
+    @SuppressWarnings("unchecked")
     public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
 
-        rank = new int[n];
         parent = new int[n];
+        forbidden = new HashSet[n];
 
         for (int i = 0; i < n; i++) {
             parent[i] = i;
+            forbidden[i] = new HashSet<>();
+        }
+
+        // Preprocess restrictions
+        for (int[] res : restrictions) {
+            int u = res[0];
+            int v = res[1];
+
+            forbidden[u].add(v);
+            forbidden[v].add(u);
         }
 
         boolean[] ans = new boolean[requests.length];
@@ -26,51 +40,48 @@ class Solution {
                 continue;
             }
 
-            boolean valid = true;
-
-            for (int[] res : restrictions) {
-                int a = res[0];
-                int b = res[1];
-
-                int rootA = findParent(a);
-                int rootB = findParent(b);
-
-                if ((rootA == rootU && rootB == rootV) ||
-                        (rootA == rootV && rootB == rootU)) {
-                    valid = false;
-                    break;
-                }
+            // O(1) average restriction check
+            if (forbidden[rootU].contains(rootV)) {
+                continue;
             }
 
-            if (valid) {
-                UnionByRank(u, v);
-                ans[i] = true;
-            }
+            merge(rootU, rootV);
+            ans[i] = true;
         }
+
         return ans;
     }
 
     public int findParent(int node) {
-        if (node == parent[node])
+        if (parent[node] == node)
             return node;
 
         return parent[node] = findParent(parent[node]);
     }
 
-    public void UnionByRank(int u, int v) {
-        int finalParent_u = findParent(u);
-        int finalParent_v = findParent(v);
+    public void merge(int a, int b) {
 
-        if (finalParent_u == finalParent_v)
-            return;
-
-        if (rank[finalParent_v] < rank[finalParent_u]) {
-            parent[finalParent_v] = finalParent_u;
-        } else if (rank[finalParent_v] > rank[finalParent_u]) {
-            parent[finalParent_u] = finalParent_v;
-        } else {
-            parent[finalParent_v] = finalParent_u;
-            rank[finalParent_u]++;
+        // Always merge the smaller forbidden set into the larger one
+        if (forbidden[a].size() < forbidden[b].size()) {
+            int temp = a;
+            a = b;
+            b = temp;
         }
+
+        parent[b] = a;
+
+        // Update all restrictions pointing to the old component b
+        for (int neighbor : forbidden[b]) {
+
+            forbidden[neighbor].remove(b);
+            forbidden[neighbor].add(a);
+
+            forbidden[a].add(neighbor);
+        }
+
+        forbidden[a].remove(a);
+        forbidden[a].remove(b);
+
+        forbidden[b].clear();
     }
 }
