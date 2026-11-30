@@ -1,69 +1,66 @@
 class SummaryRanges {
-    TreeMap<Integer, Integer> map;
+
+    List<int[]> intervals;
 
     public SummaryRanges() {
-        map = new TreeMap<>();
+        intervals = new ArrayList<>();
     }
 
     public void addNum(int value) {
 
-        Map.Entry<Integer, Integer> lower = map.floorEntry(value);
-        Map.Entry<Integer, Integer> upper = map.ceilingEntry(value);
+        int left = 0;
+        int right = intervals.size();
 
-        // Case 1: Value is already inside an interval
-        if (lower != null && lower.getValue() >= value) {
+        // Find the first interval whose end >= value
+        while (left < right) {
+            int mid = left + (right - left) / 2;
+
+            if (intervals.get(mid)[1] < value) {
+                left = mid + 1;
+            } else {
+                right = mid;
+            }
+        }
+
+        int i = left;
+
+        if (i < intervals.size() && intervals.get(i)[0] <= value) {
             return;
         }
 
-        // Case 2: Merge with both intervals
-        if (lower != null && upper != null &&
-                lower.getValue() + 1 == value &&
-                upper.getKey() == value + 1) {
+        boolean mergeLeft = i > 0 && intervals.get(i - 1)[1] + 1 == value;
 
-            int start = lower.getKey();
-            int end = upper.getValue();
+        boolean mergeRight = i < intervals.size() && intervals.get(i)[0] - 1 == value;
 
-            map.remove(lower.getKey());
-            map.remove(upper.getKey());
-
-            map.put(start, end);
+        if (mergeLeft && mergeRight) {
+            intervals.get(i - 1)[1] = intervals.get(i)[1];
+            intervals.remove(i);
         }
 
-        // Case 3: Merge with the previous interval
-        else if (lower != null && lower.getValue() + 1 == value) {
-            map.put(lower.getKey(), value);
+        // Merge with previous interval
+        else if (mergeLeft) {
+            intervals.get(i - 1)[1] = value;
         }
 
-        // Case 4: Merge with the next interval
-        else if (upper != null && upper.getKey() - 1 == value) {
-            map.remove(upper.getKey());
-            map.put(value, upper.getValue());
+        // Merge with next interval
+        else if (mergeRight) {
+            intervals.get(i)[0] = value;
         }
 
-        // Case 5: Create a new interval
+        // Create a new interval
         else {
-            map.put(value, value);
+            intervals.add(i, new int[] { value, value });
         }
-
     }
 
     public int[][] getIntervals() {
-        int[][] ans = new int[map.size()][2];
-        int i = 0;
+        int[][] ans = new int[intervals.size()][2];
 
-        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
-            ans[i][0] = entry.getKey();
-            ans[i][1] = entry.getValue();
-            i++;
+        for (int i = 0; i < intervals.size(); i++) {
+            ans[i][0] = intervals.get(i)[0];
+            ans[i][1] = intervals.get(i)[1];
         }
 
         return ans;
     }
 }
-
-/**
- * Your SummaryRanges object will be instantiated and called as such:
- * SummaryRanges obj = new SummaryRanges();
- * obj.addNum(value);
- * int[][] param_2 = obj.getIntervals();
- */
