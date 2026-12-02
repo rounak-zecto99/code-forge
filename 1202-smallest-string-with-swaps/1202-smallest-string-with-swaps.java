@@ -1,15 +1,17 @@
 class Solution {
+
     int[] parent;
     int[] size;
 
     public int find(int node) {
-        if (node == parent[node]) {
+        if (parent[node] == node) {
             return node;
         }
+
         return parent[node] = find(parent[node]);
     }
 
-    public void UnionBySize(int u, int v) {
+    public void unionBySize(int u, int v) {
         int rootU = find(u);
         int rootV = find(v);
 
@@ -27,7 +29,8 @@ class Solution {
         size[rootV] += size[rootU];
     }
 
-    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
+    public String smallestStringWithSwaps(
+            String s, List<List<Integer>> pairs) {
 
         int n = s.length();
 
@@ -39,27 +42,38 @@ class Solution {
             size[i] = 1;
         }
 
+        // Step 1: Build the connected components.
         for (List<Integer> pair : pairs) {
-            int u = pair.get(0);
-            int v = pair.get(1);
-
-            UnionBySize(u, v);
+            unionBySize(pair.get(0), pair.get(1));
         }
 
-        HashMap<Integer, PriorityQueue<Character>> map = new HashMap<>();
+        // Step 2: Count characters in each component.
+        int[][] freq = new int[n][26];
+
+        for (int i = 0; i < n; i++) {
+            int root = find(i);
+            freq[root][s.charAt(i) - 'a']++;
+        }
+
+        // Step 3: Reconstruct the smallest string.
+        StringBuilder result = new StringBuilder(n);
+
+        int[] nextChar = new int[n];
 
         for (int i = 0; i < n; i++) {
             int root = find(i);
 
-            map.computeIfAbsent(root, k -> new PriorityQueue<>()).offer(s.charAt(i));
-        }
+            // Find the smallest remaining character.
+            while (nextChar[root] < 26 &&
+                   freq[root][nextChar[root]] == 0) {
+                nextChar[root]++;
+            }
 
-        StringBuilder result = new StringBuilder();
+            int ch = nextChar[root];
 
-        for (int i = 0; i < n; i++) {
-            int root = find(i);
+            result.append((char) ('a' + ch));
 
-            result.append(map.get(root).poll());
+            freq[root][ch]--;
         }
 
         return result.toString();
