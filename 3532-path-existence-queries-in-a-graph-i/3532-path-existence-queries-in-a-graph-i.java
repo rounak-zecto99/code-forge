@@ -12,37 +12,32 @@ class Solution {
             size[i] = 1;
         }
 
-        // Binary Search + DSU
-        for (int i = 0; i < n; i++) {
-
-            int upperB = upperBond(i, maxDiff, nums[i], nums);
-
-            if (upperB > i + 1) {
-                UnionBySize(i, upperB - 1);
+        for (int i = 0; i < n - 1; i++) {
+            if (nums[i + 1] - nums[i] <= maxDiff) {
+                UnionBySize(i, i + 1);
             }
         }
-
+        
         boolean[] ans = new boolean[queries.length];
+        int idx = 0;
 
-        for (int i = 0; i < queries.length; i++) {
+        for (int[] query : queries) {
+            int A = query[0];
+            int B = query[1];
 
-            int a = queries[i][0];
-            int b = queries[i][1];
+            int rootA = find(A);
+            int rootB = find(B);
 
-            ans[i] = find(a) == find(b);
+            ans[idx++] = rootA == rootB;
         }
-
         return ans;
     }
 
-    // First index where nums[index] - cur > maxDiff
-    public int upperBond(int s, int maxDiff, int cur, int[] nums) {
-
-        int start = s + 1;
+    public int upperBond(int s, int maxDiff, int cur, int[] nums) { //max <=
+        int start = s;
         int end = nums.length;
 
         while (start < end) {
-
             int mid = start + (end - start) / 2;
 
             if (nums[mid] - cur <= maxDiff) {
@@ -51,22 +46,23 @@ class Solution {
                 end = mid;
             }
         }
-
         return start;
     }
 
     public int find(int u) {
-        if (u == parent[u]) return u;
+        if (u == parent[u])
+            return u;
 
         return parent[u] = find(parent[u]);
     }
 
     public void UnionBySize(int u, int v) {
-
         int rootU = find(u);
         int rootV = find(v);
 
-        if (rootU == rootV) return;
+        if (rootU == rootV) {
+            return;
+        }
 
         if (size[rootU] < size[rootV]) {
             int temp = rootU;
