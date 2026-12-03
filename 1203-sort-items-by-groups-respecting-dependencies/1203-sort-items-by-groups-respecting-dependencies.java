@@ -52,21 +52,19 @@ class Solution {
         }
 
         while (!q.isEmpty()) {
-            int size = q.size();
 
-            for (int i = 0; i < size; i++) {
-                int cur = q.poll();
+            int cur = q.poll();
 
-                grpOrder[index++] = cur;
+            grpOrder[index++] = cur;
 
-                for (int j : groupGraph.getOrDefault(cur, Collections.emptyList())) {
-                    grpInDegree[j]--;
+            for (int j : groupGraph.getOrDefault(cur, Collections.emptyList())) {
+                grpInDegree[j]--;
 
-                    if (grpInDegree[j] == 0) {
-                        q.offer(j);
-                    }
+                if (grpInDegree[j] == 0) {
+                    q.offer(j);
                 }
             }
+
         }
 
         if (index != gpId) {
@@ -100,25 +98,23 @@ class Solution {
         int counter = 0;
 
         while (!q.isEmpty()) {
-            int size = q.size();
 
-            for (int i = 0; i < size; i++) {
-                int cur = q.poll();
+            int cur = q.poll();
 
-                ans[ind++] = cur;
-                counter++;
+            ans[ind++] = cur;
+            counter++;
 
-                for (int j : graph.getOrDefault(cur, Collections.emptyList())) {
+            for (int j : graph.getOrDefault(cur, Collections.emptyList())) {
 
-                    if (group[j] != group[cur])
-                        continue;
+                if (group[j] != group[cur])
+                    continue;
 
-                    localInDegree[j]--;
+                localInDegree[j]--;
 
-                    if (localInDegree[j] == 0) {
-                        q.offer(j);
-                    }
+                if (localInDegree[j] == 0) {
+                    q.offer(j);
                 }
+
             }
         }
         return counter == n;
