@@ -235,6 +235,7 @@
 | [3446-sort-matrix-by-diagonals](https://github.com/rounak-zecto99/code-forge/tree/master/3446-sort-matrix-by-diagonals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/3483-unique-3-digit-even-numbers) |
 | [3524-find-x-value-of-array-i](https://github.com/rounak-zecto99/code-forge/tree/master/3524-find-x-value-of-array-i) |
+| [3532-path-existence-queries-in-a-graph-i](https://github.com/rounak-zecto99/code-forge/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3540-minimum-time-to-visit-all-houses](https://github.com/rounak-zecto99/code-forge/tree/master/3540-minimum-time-to-visit-all-houses) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rounak-zecto99/code-forge/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3610-minimum-number-of-primes-to-sum-to-target](https://github.com/rounak-zecto99/code-forge/tree/master/3610-minimum-number-of-primes-to-sum-to-target) |
@@ -313,6 +314,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/rounak-zecto99/code-forge/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2540-minimum-common-value](https://github.com/rounak-zecto99/code-forge/tree/master/2540-minimum-common-value) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/rounak-zecto99/code-forge/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
+| [3532-path-existence-queries-in-a-graph-i](https://github.com/rounak-zecto99/code-forge/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/rounak-zecto99/code-forge/tree/master/3824-minimum-k-to-reduce-array-within-limit) |
 | [3934-smallest-unique-subarray](https://github.com/rounak-zecto99/code-forge/tree/master/3934-smallest-unique-subarray) |
 ## Dynamic Programming
@@ -1087,6 +1089,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/rounak-zecto99/code-forge/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rounak-zecto99/code-forge/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/3483-unique-3-digit-even-numbers) |
+| [3532-path-existence-queries-in-a-graph-i](https://github.com/rounak-zecto99/code-forge/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rounak-zecto99/code-forge/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3843-first-element-with-unique-frequency](https://github.com/rounak-zecto99/code-forge/tree/master/3843-first-element-with-unique-frequency) |
 | [3934-smallest-unique-subarray](https://github.com/rounak-zecto99/code-forge/tree/master/3934-smallest-unique-subarray) |
@@ -1617,6 +1620,7 @@
 | [1267-count-servers-that-communicate](https://github.com/rounak-zecto99/code-forge/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/rounak-zecto99/code-forge/tree/master/1631-path-with-minimum-effort) |
 | [2076-process-restricted-friend-requests](https://github.com/rounak-zecto99/code-forge/tree/master/2076-process-restricted-friend-requests) |
+| [3532-path-existence-queries-in-a-graph-i](https://github.com/rounak-zecto99/code-forge/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rounak-zecto99/code-forge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Number Theory
 |  |
@@ -1794,6 +1798,7 @@
 | [2076-process-restricted-friend-requests](https://github.com/rounak-zecto99/code-forge/tree/master/2076-process-restricted-friend-requests) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rounak-zecto99/code-forge/tree/master/2360-longest-cycle-in-a-graph) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/rounak-zecto99/code-forge/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
+| [3532-path-existence-queries-in-a-graph-i](https://github.com/rounak-zecto99/code-forge/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 ## Topological Sort
 |  |
