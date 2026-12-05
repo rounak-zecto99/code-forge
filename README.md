@@ -867,6 +867,7 @@
 | [3146-permutation-difference-between-two-strings](https://github.com/rounak-zecto99/code-forge/tree/master/3146-permutation-difference-between-two-strings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rounak-zecto99/code-forge/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/rounak-zecto99/code-forge/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rounak-zecto99/code-forge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rounak-zecto99/code-forge/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rounak-zecto99/code-forge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -917,6 +918,7 @@
 | [2211-count-collisions-on-a-road](https://github.com/rounak-zecto99/code-forge/tree/master/2211-count-collisions-on-a-road) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rounak-zecto99/code-forge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3834-merge-adjacent-equal-elements](https://github.com/rounak-zecto99/code-forge/tree/master/3834-merge-adjacent-equal-elements) |
 ## Simulation
 |  |
@@ -931,6 +933,7 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rounak-zecto99/code-forge/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3360-stone-removal-game](https://github.com/rounak-zecto99/code-forge/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/rounak-zecto99/code-forge/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rounak-zecto99/code-forge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/rounak-zecto99/code-forge/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3834-merge-adjacent-equal-elements](https://github.com/rounak-zecto99/code-forge/tree/master/3834-merge-adjacent-equal-elements) |
 | [4020-elevator-requests-i](https://github.com/rounak-zecto99/code-forge/tree/master/4020-elevator-requests-i) |
