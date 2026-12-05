@@ -15,12 +15,7 @@ class Solution {
                 stack[++idx] = cur;
             }
         }
-        StringBuilder sb = new StringBuilder();
-
-        for(int i=0; i <= idx; i++){
-            sb.append(stack[i]);
-        }
-
-        return sb.toString();
+        
+        return new String(stack, 0, idx+1);
     }
 }
