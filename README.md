@@ -387,6 +387,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rounak-zecto99/code-forge/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rounak-zecto99/code-forge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rounak-zecto99/code-forge/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rounak-zecto99/code-forge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rounak-zecto99/code-forge/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2370-longest-ideal-subsequence](https://github.com/rounak-zecto99/code-forge/tree/master/2370-longest-ideal-subsequence) |
 | [2518-number-of-great-partitions](https://github.com/rounak-zecto99/code-forge/tree/master/2518-number-of-great-partitions) |
@@ -429,6 +430,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rounak-zecto99/code-forge/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1927-sum-game](https://github.com/rounak-zecto99/code-forge/tree/master/1927-sum-game) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/rounak-zecto99/code-forge/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rounak-zecto99/code-forge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2087-minimum-cost-homecoming-of-a-robot-in-a-grid](https://github.com/rounak-zecto99/code-forge/tree/master/2087-minimum-cost-homecoming-of-a-robot-in-a-grid) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/rounak-zecto99/code-forge/tree/master/2139-minimum-moves-to-reach-target-score) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/rounak-zecto99/code-forge/tree/master/2195-append-k-integers-with-minimal-sum) |
@@ -853,6 +855,7 @@
 | [1927-sum-game](https://github.com/rounak-zecto99/code-forge/tree/master/1927-sum-game) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/rounak-zecto99/code-forge/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/rounak-zecto99/code-forge/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rounak-zecto99/code-forge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rounak-zecto99/code-forge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2166-design-bitset](https://github.com/rounak-zecto99/code-forge/tree/master/2166-design-bitset) |
 | [2211-count-collisions-on-a-road](https://github.com/rounak-zecto99/code-forge/tree/master/2211-count-collisions-on-a-road) |
