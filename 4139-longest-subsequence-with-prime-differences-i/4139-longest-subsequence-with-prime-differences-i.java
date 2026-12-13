@@ -12,7 +12,7 @@ class Solution {
 
         for(int i = 2; i < 101; i++){
             if(!prime[i]){
-                for(int j = i*i; j < 101; j++){
+                for(int j = i*i; j < 101; j+=i){
                     prime[j] = true;
                 }
             }
