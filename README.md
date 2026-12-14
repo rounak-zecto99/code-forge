@@ -251,6 +251,7 @@
 | [3693-climbing-stairs-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rounak-zecto99/code-forge/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rounak-zecto99/code-forge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/rounak-zecto99/code-forge/tree/master/3824-minimum-k-to-reduce-array-within-limit) |
 | [3834-merge-adjacent-equal-elements](https://github.com/rounak-zecto99/code-forge/tree/master/3834-merge-adjacent-equal-elements) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rounak-zecto99/code-forge/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -454,6 +455,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rounak-zecto99/code-forge/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rounak-zecto99/code-forge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rounak-zecto99/code-forge/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/rounak-zecto99/code-forge/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/rounak-zecto99/code-forge/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
@@ -567,6 +569,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rounak-zecto99/code-forge/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rounak-zecto99/code-forge/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rounak-zecto99/code-forge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3886-sum-of-sortable-integers](https://github.com/rounak-zecto99/code-forge/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4027-elevator-requests-iii](https://github.com/rounak-zecto99/code-forge/tree/master/4027-elevator-requests-iii) |
@@ -1011,6 +1014,7 @@
 | [2351-first-letter-to-appear-twice](https://github.com/rounak-zecto99/code-forge/tree/master/2351-first-letter-to-appear-twice) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/rounak-zecto99/code-forge/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/rounak-zecto99/code-forge/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rounak-zecto99/code-forge/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/rounak-zecto99/code-forge/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [4027-elevator-requests-iii](https://github.com/rounak-zecto99/code-forge/tree/master/4027-elevator-requests-iii) |
