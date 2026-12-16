@@ -253,6 +253,7 @@
 | [3693-climbing-stairs-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rounak-zecto99/code-forge/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rounak-zecto99/code-forge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rounak-zecto99/code-forge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/rounak-zecto99/code-forge/tree/master/3824-minimum-k-to-reduce-array-within-limit) |
 | [3834-merge-adjacent-equal-elements](https://github.com/rounak-zecto99/code-forge/tree/master/3834-merge-adjacent-equal-elements) |
@@ -411,6 +412,7 @@
 | [3610-minimum-number-of-primes-to-sum-to-target](https://github.com/rounak-zecto99/code-forge/tree/master/3610-minimum-number-of-primes-to-sum-to-target) |
 | [3665-twisted-mirror-path-count](https://github.com/rounak-zecto99/code-forge/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rounak-zecto99/code-forge/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/rounak-zecto99/code-forge/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/rounak-zecto99/code-forge/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [4027-elevator-requests-iii](https://github.com/rounak-zecto99/code-forge/tree/master/4027-elevator-requests-iii) |
