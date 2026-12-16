@@ -18,13 +18,11 @@ class Solution {
             map.put(rep,pos);
         }
 
-        int [] ans = new int[nums.length];
-
         for(int k : map.keySet()){
             int idx = map.get(k);
 
-            ans[idx] = k;
+            nums[idx] = k;
         }
-        return ans;
+        return nums;
     }
 }
