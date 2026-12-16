@@ -410,6 +410,7 @@
 | [2518-number-of-great-partitions](https://github.com/rounak-zecto99/code-forge/tree/master/2518-number-of-great-partitions) |
 | [2646-minimize-the-total-price-of-the-trips](https://github.com/rounak-zecto99/code-forge/tree/master/2646-minimize-the-total-price-of-the-trips) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/rounak-zecto99/code-forge/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
+| [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/rounak-zecto99/code-forge/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/rounak-zecto99/code-forge/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
 | [3524-find-x-value-of-array-i](https://github.com/rounak-zecto99/code-forge/tree/master/3524-find-x-value-of-array-i) |
 | [3610-minimum-number-of-primes-to-sum-to-target](https://github.com/rounak-zecto99/code-forge/tree/master/3610-minimum-number-of-primes-to-sum-to-target) |
