@@ -1,44 +1,21 @@
 class Solution {
+    List<String> ans = new ArrayList<>();
 
-    // Main function to break the string into words
     public List<String> wordBreak(String s, List<String> wordDict) {
-        Set<String> wordSet = new HashSet<>(wordDict);
-        Map<String, List<String>> memoization = new HashMap<>();
-        return dfs(s, wordSet, memoization);
+         helper(s,wordDict,0,"");
+         return ans;
     }
 
-    // Depth-first search function to find all possible word break combinations
-    private List<String> dfs(
-        String remainingStr,
-        Set<String> wordSet,
-        Map<String, List<String>> memoization
-    ) {
-        // Check if result for this substring is already memoized
-        if (memoization.containsKey(remainingStr)) {
-            return memoization.get(remainingStr);
+    public void helper(String s, List<String> wordDict, int index, String sb){
+        if(index == s.length()){
+            ans.add(sb.substring(0,sb.length() - 1));
+            return;
         }
 
-        // Base case: when the string is empty, return a list containing an empty string
-        if (remainingStr.isEmpty()) return Collections.singletonList("");
-        List<String> results = new ArrayList<>();
-        for (int i = 1; i <= remainingStr.length(); ++i) {
-            String currentWord = remainingStr.substring(0, i);
-            // If the current substring is a valid word
-            if (wordSet.contains(currentWord)) {
-                for (String nextWord : dfs(
-                    remainingStr.substring(i),
-                    wordSet,
-                    memoization
-                )) {
-                    // Append current word and next word with space in between if next word exists
-                    results.add(
-                        currentWord + (nextWord.isEmpty() ? "" : " ") + nextWord
-                    );
-                }
+        for(int i = index; i <= s.length(); i++){
+            if(wordDict.contains(s.substring(index,i))){
+                helper(s,wordDict , i , sb + s.substring(index,i) + " ");
             }
         }
-        // Memoize the results for the current substring
-        memoization.put(remainingStr, results);
-        return results;
     }
 }
