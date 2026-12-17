@@ -80,6 +80,7 @@
 | [0280-wiggle-sort](https://github.com/rounak-zecto99/code-forge/tree/master/0280-wiggle-sort) |
 | [0283-move-zeroes](https://github.com/rounak-zecto99/code-forge/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/rounak-zecto99/code-forge/tree/master/0287-find-the-duplicate-number) |
+| [0289-game-of-life](https://github.com/rounak-zecto99/code-forge/tree/master/0289-game-of-life) |
 | [0296-best-meeting-point](https://github.com/rounak-zecto99/code-forge/tree/master/0296-best-meeting-point) |
 | [0300-longest-increasing-subsequence](https://github.com/rounak-zecto99/code-forge/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rounak-zecto99/code-forge/tree/master/0322-coin-change) |
@@ -961,6 +962,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/rounak-zecto99/code-forge/tree/master/0258-add-digits) |
+| [0289-game-of-life](https://github.com/rounak-zecto99/code-forge/tree/master/0289-game-of-life) |
 | [0735-asteroid-collision](https://github.com/rounak-zecto99/code-forge/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/rounak-zecto99/code-forge/tree/master/0844-backspace-string-compare) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/rounak-zecto99/code-forge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -1248,6 +1250,7 @@
 | [0200-number-of-islands](https://github.com/rounak-zecto99/code-forge/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/rounak-zecto99/code-forge/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rounak-zecto99/code-forge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0289-game-of-life](https://github.com/rounak-zecto99/code-forge/tree/master/0289-game-of-life) |
 | [0296-best-meeting-point](https://github.com/rounak-zecto99/code-forge/tree/master/0296-best-meeting-point) |
 | [0407-trapping-rain-water-ii](https://github.com/rounak-zecto99/code-forge/tree/master/0407-trapping-rain-water-ii) |
 | [0531-lonely-pixel-i](https://github.com/rounak-zecto99/code-forge/tree/master/0531-lonely-pixel-i) |
