@@ -248,6 +248,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3446-sort-matrix-by-diagonals](https://github.com/rounak-zecto99/code-forge/tree/master/3446-sort-matrix-by-diagonals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rounak-zecto99/code-forge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/rounak-zecto99/code-forge/tree/master/3524-find-x-value-of-array-i) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rounak-zecto99/code-forge/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3540-minimum-time-to-visit-all-houses](https://github.com/rounak-zecto99/code-forge/tree/master/3540-minimum-time-to-visit-all-houses) |
@@ -420,6 +421,7 @@
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/rounak-zecto99/code-forge/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/rounak-zecto99/code-forge/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/rounak-zecto99/code-forge/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rounak-zecto99/code-forge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/rounak-zecto99/code-forge/tree/master/3524-find-x-value-of-array-i) |
 | [3610-minimum-number-of-primes-to-sum-to-target](https://github.com/rounak-zecto99/code-forge/tree/master/3610-minimum-number-of-primes-to-sum-to-target) |
 | [3665-twisted-mirror-path-count](https://github.com/rounak-zecto99/code-forge/tree/master/3665-twisted-mirror-path-count) |
@@ -504,6 +506,7 @@
 | [2536-increment-submatrices-by-one](https://github.com/rounak-zecto99/code-forge/tree/master/2536-increment-submatrices-by-one) |
 | [3364-minimum-positive-sum-subarray](https://github.com/rounak-zecto99/code-forge/tree/master/3364-minimum-positive-sum-subarray) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/rounak-zecto99/code-forge/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rounak-zecto99/code-forge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3540-minimum-time-to-visit-all-houses](https://github.com/rounak-zecto99/code-forge/tree/master/3540-minimum-time-to-visit-all-houses) |
 | [3903-smallest-stable-index-i](https://github.com/rounak-zecto99/code-forge/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3904-smallest-stable-index-ii) |
@@ -1979,4 +1982,8 @@
 |  |
 | ------- |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/rounak-zecto99/code-forge/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rounak-zecto99/code-forge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
