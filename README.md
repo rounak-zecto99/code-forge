@@ -726,6 +726,7 @@
 | [0355-design-twitter](https://github.com/rounak-zecto99/code-forge/tree/master/0355-design-twitter) |
 | [0622-design-circular-queue](https://github.com/rounak-zecto99/code-forge/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/rounak-zecto99/code-forge/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/0707-design-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2487-remove-nodes-from-linked-list) |
@@ -1503,6 +1504,7 @@
 | [0622-design-circular-queue](https://github.com/rounak-zecto99/code-forge/tree/master/0622-design-circular-queue) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/rounak-zecto99/code-forge/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/rounak-zecto99/code-forge/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/rounak-zecto99/code-forge/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/rounak-zecto99/code-forge/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/1352-product-of-the-last-k-numbers) |
