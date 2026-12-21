@@ -219,6 +219,7 @@
 | [2256-minimum-average-difference](https://github.com/rounak-zecto99/code-forge/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rounak-zecto99/code-forge/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rounak-zecto99/code-forge/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/rounak-zecto99/code-forge/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2295-replace-elements-in-an-array](https://github.com/rounak-zecto99/code-forge/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/rounak-zecto99/code-forge/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rounak-zecto99/code-forge/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -503,6 +504,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rounak-zecto99/code-forge/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/rounak-zecto99/code-forge/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2256-minimum-average-difference](https://github.com/rounak-zecto99/code-forge/tree/master/2256-minimum-average-difference) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/rounak-zecto99/code-forge/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/rounak-zecto99/code-forge/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2536-increment-submatrices-by-one](https://github.com/rounak-zecto99/code-forge/tree/master/2536-increment-submatrices-by-one) |
 | [3364-minimum-positive-sum-subarray](https://github.com/rounak-zecto99/code-forge/tree/master/3364-minimum-positive-sum-subarray) |
@@ -971,6 +973,7 @@
 | [1944-number-of-visible-people-in-a-queue](https://github.com/rounak-zecto99/code-forge/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/rounak-zecto99/code-forge/tree/master/2104-sum-of-subarray-ranges) |
 | [2211-count-collisions-on-a-road](https://github.com/rounak-zecto99/code-forge/tree/master/2211-count-collisions-on-a-road) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/rounak-zecto99/code-forge/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rounak-zecto99/code-forge/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -1015,6 +1018,7 @@
 | [1776-car-fleet-ii](https://github.com/rounak-zecto99/code-forge/tree/master/1776-car-fleet-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/rounak-zecto99/code-forge/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/rounak-zecto99/code-forge/tree/master/2104-sum-of-subarray-ranges) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/rounak-zecto99/code-forge/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rounak-zecto99/code-forge/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bit Manipulation
