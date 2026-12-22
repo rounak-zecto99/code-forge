@@ -180,6 +180,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rounak-zecto99/code-forge/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1463-cherry-pickup-ii](https://github.com/rounak-zecto99/code-forge/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/rounak-zecto99/code-forge/tree/master/1470-shuffle-the-array) |
+| [1472-design-browser-history](https://github.com/rounak-zecto99/code-forge/tree/master/1472-design-browser-history) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rounak-zecto99/code-forge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rounak-zecto99/code-forge/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rounak-zecto99/code-forge/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -731,6 +732,7 @@
 | [0622-design-circular-queue](https://github.com/rounak-zecto99/code-forge/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/rounak-zecto99/code-forge/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/0707-design-linked-list) |
+| [1472-design-browser-history](https://github.com/rounak-zecto99/code-forge/tree/master/1472-design-browser-history) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rounak-zecto99/code-forge/tree/master/2487-remove-nodes-from-linked-list) |
@@ -970,6 +972,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rounak-zecto99/code-forge/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rounak-zecto99/code-forge/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/rounak-zecto99/code-forge/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1472-design-browser-history](https://github.com/rounak-zecto99/code-forge/tree/master/1472-design-browser-history) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rounak-zecto99/code-forge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rounak-zecto99/code-forge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1776-car-fleet-ii](https://github.com/rounak-zecto99/code-forge/tree/master/1776-car-fleet-ii) |
@@ -1518,6 +1521,7 @@
 | [0933-number-of-recent-calls](https://github.com/rounak-zecto99/code-forge/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/rounak-zecto99/code-forge/tree/master/1357-apply-discount-every-n-orders) |
+| [1472-design-browser-history](https://github.com/rounak-zecto99/code-forge/tree/master/1472-design-browser-history) |
 | [2166-design-bitset](https://github.com/rounak-zecto99/code-forge/tree/master/2166-design-bitset) |
 ## Binary Search Tree
 |  |
@@ -1590,6 +1594,7 @@
 | [0901-online-stock-span](https://github.com/rounak-zecto99/code-forge/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/rounak-zecto99/code-forge/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rounak-zecto99/code-forge/tree/master/1352-product-of-the-last-k-numbers) |
+| [1472-design-browser-history](https://github.com/rounak-zecto99/code-forge/tree/master/1472-design-browser-history) |
 ## Bitmask
 |  |
 | ------- |
@@ -1868,6 +1873,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rounak-zecto99/code-forge/tree/master/0146-lru-cache) |
+| [1472-design-browser-history](https://github.com/rounak-zecto99/code-forge/tree/master/1472-design-browser-history) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
