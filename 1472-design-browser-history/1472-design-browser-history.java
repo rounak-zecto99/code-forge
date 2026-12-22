@@ -12,10 +12,18 @@ class Node {
 class BrowserHistory {
     Node cur;
     Node head;
+    Node last;
+
+    int steps;
+    int max;
 
     public BrowserHistory(String homepage) {
         head = new Node(homepage);
         cur = head;
+        last = head;
+
+        steps = 0;
+        max = 0;
     }
 
     public void visit(String url) {
@@ -25,21 +33,39 @@ class BrowserHistory {
         temp.prev = cur;
 
         cur = temp;
+
+        steps++;
+        max = steps;
+        last = temp;
     }
 
     public String back(int x) {
-        while (x > 0 && cur.prev != null) {
+        if (x >= steps) {
+            cur = head;
+            steps = 0;
+            return cur.val;
+        }
+
+        steps -= x;
+
+        while (x-- > 0) {
             cur = cur.prev;
-            x--;
         }
 
         return cur.val;
     }
 
     public String forward(int x) {
-        while (x > 0 && cur.next != null) {
+        if (steps + x >= max) {
+            cur = last;
+            steps = max;
+            return cur.val;
+        }
+
+        steps += x;
+
+        while (x-- > 0) {
             cur = cur.next;
-            x--;
         }
 
         return cur.val;
