@@ -679,6 +679,7 @@
 | [3870-count-commas-in-range](https://github.com/rounak-zecto99/code-forge/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/rounak-zecto99/code-forge/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/rounak-zecto99/code-forge/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/rounak-zecto99/code-forge/tree/master/3894-traffic-signal-color) |
 | [4098-minimize-the-maximum-value-of-gcd-connected-array](https://github.com/rounak-zecto99/code-forge/tree/master/4098-minimize-the-maximum-value-of-gcd-connected-array) |
 ## Recursion
 |  |
@@ -931,6 +932,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rounak-zecto99/code-forge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rounak-zecto99/code-forge/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rounak-zecto99/code-forge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/rounak-zecto99/code-forge/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/rounak-zecto99/code-forge/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -1002,6 +1004,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rounak-zecto99/code-forge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/rounak-zecto99/code-forge/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3834-merge-adjacent-equal-elements](https://github.com/rounak-zecto99/code-forge/tree/master/3834-merge-adjacent-equal-elements) |
+| [3894-traffic-signal-color](https://github.com/rounak-zecto99/code-forge/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/rounak-zecto99/code-forge/tree/master/4020-elevator-requests-i) |
 ## Monotonic Stack
 |  |
