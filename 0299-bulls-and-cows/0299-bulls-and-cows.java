@@ -23,6 +23,11 @@ class Solution {
             cows += Math.min(secretHash[i] , guessHash[i]);
         }
 
-        return new String(bull + "A" + cows + "B");
+        return new StringBuilder()
+        .append(bull)
+        .append("A")
+        .append(cows)
+        .append("B")
+        .toString();
     }
 }
