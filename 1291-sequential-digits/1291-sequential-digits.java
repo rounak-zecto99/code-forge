@@ -24,7 +24,7 @@ class Solution {
     void helper(int digit){
         if(digit > 9)
         return;
-        
+
         for(int i = 1; i <= 10 - digit; i++){
             int num = digitGen(i,digit);
 
